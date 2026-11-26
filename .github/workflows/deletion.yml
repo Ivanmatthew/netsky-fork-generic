@@ -26,7 +26,7 @@ jobs:
       - run: rm -rf bundles/${{ github.event.ref }}
 
       - name: Deploy to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@4.6.1
+        uses: JamesIves/github-pages-deploy-action@v4.6.1
         with:
           branch: gh-pages
           folder: bundles
